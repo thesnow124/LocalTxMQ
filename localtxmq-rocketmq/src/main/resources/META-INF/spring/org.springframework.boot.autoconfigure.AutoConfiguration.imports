@@ -1,0 +1,2 @@
+com.github.localtxmq.rocketmq.config.RocketMqAutoConfiguration
+com.github.localtxmq.rocketmq.config.RocketMqConsumerAutoConfiguration

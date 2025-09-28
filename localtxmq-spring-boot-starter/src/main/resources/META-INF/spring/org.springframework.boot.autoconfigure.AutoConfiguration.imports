@@ -1,0 +1,3 @@
+com.github.localtxmq.starter.config.LocalTxmqAutoConfiguration
+com.github.localtxmq.starter.retry.ProducerRetryConfiguration
+com.github.localtxmq.starter.retry.ConsumerRetryConfiguration

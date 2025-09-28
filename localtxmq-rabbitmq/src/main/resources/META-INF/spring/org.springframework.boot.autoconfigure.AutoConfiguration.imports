@@ -1,0 +1,2 @@
+com.github.localtxmq.rabbitmq.config.RabbitMqAutoConfiguration
+com.github.localtxmq.rabbitmq.config.RabbitMqConsumerAutoConfiguration
